@@ -1,6 +1,11 @@
 # trit-embedded-backlog
 
-trit 的嵌入式任务卡（内部件，不并入公开树）。
+> **个人自用，不是官方项目。** 这是 bfxh 自己拆的 trit 嵌入式任务清单，用来给自己派活，
+> 不是 trit 的路线图、不代表 trit 的承诺，也不对外招募。
+>
+> - **不接受外部 PR / Issue / 合作请求**；提了会直接关。
+> - 内容随时改写、删除、重排，不保证编号稳定。
+> - 想贡献 trit 本身，请去 [`bfxh/trit`](https://github.com/bfxh/trit) 开实现 PR，一卡一 PR；卡面不进那边的公开树（`scripts/privacy_scan.py` 的 `task-doc` 门禁）。
 
 ## 为什么不放在 bfxh/trit
 
